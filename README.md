@@ -3,6 +3,10 @@
 Statične stranice aplikacije **Upecaj!** — landing + politika privatnosti.
 Hostuje ih GitHub Pages (besplatno), deploy je automatski na svaki push na `main`.
 
+**Jednokratno uključivanje (već urađeno ili uradi ovako):**
+Settings → Pages → Build and deployment → Source: **Deploy from a branch** →
+Branch: `main`, folder `/ (root)` → Save. Posle toga svaki push sam objavljuje.
+
 - Landing: https://neonknight4.github.io/upecaj-site/
 - Politika privatnosti: https://neonknight4.github.io/upecaj-site/privacy.html
   (ovaj URL ide u Play Console → App content → Privacy policy)
