@@ -16,10 +16,23 @@ Branch: `main`, folder `/ (root)` → Save. Posle toga svaki push sam objavljuje
 U `index.html` zameni blok označen sa `<!-- CTA -->`: umesto „Uskoro na Google Play"
 stavi link na `https://play.google.com/store/apps/details?id=rs.upecaj.app`.
 
+## Dizajn
+
+Boje, radijusi, senke i tipografija su preuzeti iz aplikacije
+(`lib/theme/app_colors.dart`, Baloo 2 + Manrope) i stoje kao CSS promenljive na
+vrhu `style.css`. Light i dark se prebacuju sami, po sistemskoj temi
+(`prefers-color-scheme`). Ako menjaš boje u aplikaciji, promeni ih i tu.
+
 ## Screenshot-ovi
 
-Ubaci 4–6 slika u `img/` i dodaj ih u `index.html` u sekciju „Screenshot-ovi".
-Preporuka: iste slike koje ideš na Play listing.
+Ubaci 3–6 slika u `img/` (npr. `screen-1.png`…) i otkomentariši blok
+`<!-- Screenshot-ovi: ... -->` u `index.html`. Preporuka: iste slike koje ideš
+na Play listing.
+
+## OG slika
+
+`img/og.png` (1200×630) je ono što Facebook i Viber prikažu kad negde okačiš
+link. Ako menjaš logo, regeneriši je iz `assets/brand/lockup-dark.png`.
 
 ## Ako kupiš domen (npr. upecaj.rs)
 
